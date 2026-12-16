@@ -88,3 +88,30 @@ body {
     display: none;
   }
 }
+
+#about {
+  background-color: aliceblue;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px 40px;
+  border-bottom: 4px solid #3d8b77;
+
+  h1 {
+    color: #3d8b77;
+    margin: 0;
+  }
+
+  p {
+    font-size: small;
+  }
+}
+
+@media (width >= 768px) {
+  #about {
+    height: 80vh;
+  }
+}
