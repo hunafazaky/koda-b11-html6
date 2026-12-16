@@ -2,14 +2,22 @@
 
 ## Tentang
 
-Ini adalah navigation bar yang menggunakan media query untuk menyesuaikan bentuk berdasarkan ukuran layar.
+Ini adalah web shopping yang menggunakan media query untuk menyesuaikan bentuk berdasarkan ukuran layar, serta flexbox untuk penyesuaian layout tingkat lanjut.
 
 ## Preview
 
-### Layar medium
+### Page Home
 
-![preview](./assets/docs/preview-medium.png)
+![preview](./assets/docs/preview-home.png)
 
-### Layar kecil
+### Page About
 
-![preview](./assets/docs/preview-small.png)
+![preview](./assets/docs/preview-about.png)
+
+### Page Catalog
+
+![preview](./assets/docs/preview-catalog.png)
+
+### Page Contact
+
+![preview](./assets/docs/preview-contact.png)
