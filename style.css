@@ -89,9 +89,9 @@ body {
   }
 }
 
-section {
+main > section {
   background-color: aliceblue;
-  height: 60vh;
+  min-height: 60vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -165,9 +165,38 @@ section {
   }
 }
 
+#gallery-box {
+  width: 80%;
+  margin: 40px 0;
+  gap: 4px;
+  justify-self: center;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.item {
+  box-sizing: border-box;
+  padding: 4px;
+  margin: 2px 0;
+  width: 30%;
+  aspect-ratio: 1/1;
+
+  img {
+    width: 100%;
+    border: 4px solid #3d8b77;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+  }
+
+  p {
+    font-size: x-small;
+  }
+}
+
 @media (width >= 768px) {
-  section {
-    height: 80vh;
+  main > section {
+    min-height: 80vh;
     padding: 20px 180px;
 
     form {
