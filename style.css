@@ -76,7 +76,6 @@ article {
     width: 40%;
     aspect-ratio: 2/3;
     object-fit: cover;
-    margin: 12px;
   }
 
   div > h2,
@@ -134,7 +133,7 @@ h1 {
 }
 
 #form-box {
-  min-height: 80vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -143,9 +142,10 @@ h1 {
 }
 
 form {
-  border: 1px solid #303841;
+  /* border: 1px solid #303841; */
   border-radius: 8px;
-  background-color: aliceblue;
+  color: aliceblue;
+  background-color: #07ac86;
   padding: 12px;
   width: 92%;
   display: flex;
@@ -160,7 +160,7 @@ form > div {
   flex-direction: column;
   justify-content: start;
   align-items: start;
-  gap: 4px;
+  gap: 12px;
   width: 100%;
 }
 
@@ -180,7 +180,7 @@ form > div > textarea {
 
 button {
   border: none;
-  width: 56px;
+  width: 80px;
   height: 24px;
   border-radius: 4px;
   background-color: gold;
@@ -197,30 +197,71 @@ button:active {
 }
 
 #gallery-box {
-  width: 80%;
-  margin: 40px 0;
-  gap: 4px;
-  justify-self: center;
+  width: 92%;
   display: flex;
-  justify-content: space-around;
   flex-wrap: wrap;
-  padding: 24px;
-  gap: 20px;
+  justify-content: space-around;
+  justify-self: center;
+  align-items: center;
   flex-direction: row;
-  justify-content: start;
-  align-items: start;
+
+  a {
+    text-decoration: none;
+  }
+
+  a > h3:hover {
+    color: gold;
+  }
+}
+
+#sorting-menu {
+  color: aliceblue;
+  width: 92%;
+  display: flex;
+  justify-content: space-between;
+  justify-self: center;
+  align-items: center;
+  font-size: small;
+}
+
+#sorting-menu > div {
+  margin: 8px;
+  display: flex;
+  gap: 10px;
+
+  a {
+    text-decoration: none;
+    color: aliceblue;
+  }
+
+  a:hover {
+    color: gold;
+  }
+}
+
+#sorting-menu > select:focus {
+  outline: none;
+}
+#sorting-menu > select {
+  margin: 8px;
+  height: 20px;
+  border: none;
+  border-radius: 4px;
+  background-color: transparent;
+  color: aliceblue;
+  font-weight: bold;
+  font-size: small;
+  width: 140px;
 }
 
 .item {
   box-sizing: border-box;
-  padding: 4px;
-  margin: 2px 0;
   width: 30%;
   aspect-ratio: 1/1;
 
   img {
     width: 100%;
-    border: 4px solid #303841;
+    border: 1px solid aliceblue;
     aspect-ratio: 1/1;
     object-fit: cover;
   }
@@ -238,6 +279,14 @@ button:active {
 }
 
 @media (width >= 768px) {
+  #sorting-menu > div {
+    margin: 12px;
+  }
+
+  #sorting-menu > select {
+    margin: 12px;
+  }
+
   article {
     padding: 24px;
     gap: 20px;
@@ -250,7 +299,7 @@ button:active {
   }
 
   main > section {
-    min-height: 80vh;
+    min-height: 100vh;
     padding: 20px 180px;
   }
 
