@@ -207,25 +207,32 @@ form textarea {
   display: flex;
   justify-content: space-evenly;
   align-items: center;
+}
 
-  a {
-    display: inline-block;
-    text-align: center;
-    height: 100%;
-    width: 100%;
-    line-height: 40px;
-    font-size: small;
-    text-decoration: none;
-    color: aliceblue;
-  }
+.nav-menu a,
+.nav-menu-mobile a {
+  display: inline-block;
+  text-align: center;
+  height: 100%;
+  width: 100%;
+  line-height: 40px;
+  font-size: small;
+  text-decoration: none;
+  color: aliceblue;
+}
 
-  a:hover {
-    background-color: #3d8b77;
-  }
+a:hover {
+  background-color: #3d8b77;
 }
 
 .hide {
   display: none;
+}
+
+.burger-clear {
+  position: fixed;
+  z-index: 2;
+  opacity: 0;
 }
 
 #form-box {
@@ -344,6 +351,10 @@ form textarea {
   margin: 12px;
 }
 
+.nav-burger {
+  display: none;
+}
+
 @media (width < 768px) {
   header {
     padding: 24px;
@@ -358,19 +369,16 @@ form textarea {
     flex-direction: column;
   }
 
-  nav {
-    height: fit-content;
-  }
-
   main > section {
     padding: 20px 40px;
   }
 
-  .nav-brand {
-    display: none;
+  nav {
+    justify-content: space-between;
   }
 
   .nav-menu {
+    display: none;
     flex-direction: column;
     flex: 1;
 
@@ -378,6 +386,46 @@ form textarea {
       padding-left: 24px;
       text-align: start;
     }
+  }
+
+  .nav-menu-mobile {
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    background-color: #07ac86;
+    inset: 0;
+    left: 40%;
+    justify-content: start;
+    align-items: start;
+  }
+
+  .nav-menu-container {
+    background-color: rgb(0 0 0 / 0.7);
+    position: fixed;
+    inset: 0;
+  }
+
+  .nav-menu-mobile a {
+    padding-left: 24px;
+    text-align: start;
+    height: 40px;
+  }
+
+  .nav-burger {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    width: 100%;
+    margin-bottom: 12px;
+    background-color: transparent;
+  }
+
+  .nav-burger:hover {
+    outline: 0;
+  }
+
+  .nav-burger:active {
+    background-color: transparent;
   }
 
   #sorting-menu {

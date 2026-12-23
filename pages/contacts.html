@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
   <title>Web Product Store | Contact</title>
 </head>
 
@@ -19,11 +20,22 @@
       <a href="/pages/catalog.html">CATALOG</a>
       <a href="/pages/contacts.html">CONTACTS</a>
     </div>
-    <button type="button" class="nav-burger hide">
+    <button type="button" class="nav-burger">
       <img src="/assets/icons/menu.svg" alt="menu-show">
-      <img src="/assets/icons/x.svg" alt="menu-collapse" class="hide">
     </button>
   </nav>
+  <div class="nav-menu-container hide">
+    <div class="nav-menu-mobile">
+      <button type="button" class="nav-burger">
+        <img src="/assets/icons/menu.svg" alt="menu-show" class="hide">
+        <img src="/assets/icons/x.svg" alt="menu-collapse">
+      </button>
+      <a href="/index.html">HOME</a>
+      <a href="/pages/about.html">ABOUT</a>
+      <a href="/pages/catalog.html">CATALOG</a>
+      <a href="/pages/contacts.html">CONTACTS</a>
+    </div>
+  </div>
   <main>
     <article id="form-box">
       <h1>Contact Us</h1>
